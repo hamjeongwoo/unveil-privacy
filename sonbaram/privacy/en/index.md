@@ -8,7 +8,7 @@ lang: en
 
 # Sonbaram Privacy Policy
 
-Effective date: 2026-11-30  
+Effective date: 2026-12-18  
 Operator: un-veil ("we")  
 Contact: support@un-veil.co.kr
 
@@ -22,6 +22,7 @@ We provide the Android app "Sonbaram" (the "app"). This policy explains what inf
 - The app has no sign-up or login, and **we operate no server.** We do not collect or keep your information through the app.
 - Information the app stores stays on your phone and is excluded from cloud backup and device-to-device transfer.
 - You can send gestures to friends and receive theirs (from app version 1.1.0). When you send, the app builds a file containing only the names and hand-shape numbers of the gestures you choose and hands it to the app you choose. That file does not go to the operator's servers (see section 2.5).
+- If you turn on "Change volume by pinching" in Settings (from app version 1.2.0; it is off at first), the app reads a thumb-and-index pinch and the up-and-down movement of your hand in the same way, even without a registered hand shape, and changes your phone's media volume. This feature does not store or send any new information (section 2.1).
 - The app has ads (Google AdMob) and a one-time purchase (Google Play Billing). Google may process some information for these two (sections 4 and 5).
 - The app is intended for users aged 18 and over.
 
@@ -31,7 +32,7 @@ We provide the Android app "Sonbaram" (the "app"). This policy explains what inf
 
 | Item | Details |
 |---|---|
-| Purpose | To read the hand shape shown to the camera and decide whether it matches a shape you registered |
+| Purpose | To read the hand shape shown to the camera and decide whether it matches a shape you registered. If you turn on "Change volume by pinching" in Settings (from app version 1.2.0, off by default), also to read, without any registration, a thumb-and-index pinch and the up-and-down movement of that hand in order to change your phone's media volume |
 | When | After you allow the camera: (1) the screen where you show a hand shape to create a gesture, (2) the "Try it now" screen, (3) while the "Use gestures with the camera" switch on the home screen is on |
 | How | Front-camera frames are processed only in your phone's memory and turned into the coordinates of 21 hand points; the image is then discarded at once. To tell you when it is too dark, the app computes one average-brightness number per frame, which is not stored either |
 | Stored? | No photo or video is saved as a file. The app creates no pictures or videos in your gallery or app storage |
@@ -176,4 +177,4 @@ For reports and consultations about privacy infringement, you can contact the fo
 
 When we change this policy, we will announce it on this page from 7 days before it takes effect (30 days for material changes). The change history is kept at the bottom of this page.
 
-Change history: 2026-11-04 First effective version / 2026-11-05 Added a note that "Open an app" reads the installed app list on your phone (applies from app version 1.0.1; this feature is new in 1.0.1, so how earlier versions handle information does not change) / 2026-11-30 Added section 2.5 describing the information handled and how it is processed in gesture sharing (sending and importing) (announced 2026-11-23; applies from app version 1.1.0; this feature is new in 1.1.0, so how earlier versions handle information does not change)
+Change history: 2026-11-04 First effective version / 2026-11-05 Added a note that "Open an app" reads the installed app list on your phone (applies from app version 1.0.1; this feature is new in 1.0.1, so how earlier versions handle information does not change) / 2026-11-30 Added section 2.5 describing the information handled and how it is processed in gesture sharing (sending and importing) (announced 2026-11-23; applies from app version 1.1.0; this feature is new in 1.1.0, so how earlier versions handle information does not change) / 2026-12-18: Added to the purpose in section 2.1 that, without registration, the app reads a pinch and the up-and-down movement of the hand to change media volume ("Change volume by pinching", in Settings, off by default) (announced 2026-12-11; applies from app version 1.2.0). This feature is new in 1.2.0, so how earlier versions handle information does not change, and no new information is stored or sent.
